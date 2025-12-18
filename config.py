@@ -1,0 +1,2 @@
+MAX_FILE_CHAR = 10000
+WORKING_DIR = "./calculator"
